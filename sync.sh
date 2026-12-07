@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/bash -x
 
 set -Eeuo pipefail
 shopt -s nullglob
